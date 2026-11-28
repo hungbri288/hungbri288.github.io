@@ -67,6 +67,10 @@ h3 { font-size: 1.1rem; font-weight: 700; margin: 2rem 0 .4rem; color: var(--hea
 /* profile photo floats right, email caption under it */
 .photo { float: right; width: 15.5rem; margin: .25rem 0 1rem 1.75rem; text-align: center; }
 .photo img { display: block; width: 100%; height: auto; border-radius: 3px; box-shadow: 0 1px 6px rgba(0,0,0,.25); }
+.photo .email-img[hidden] { display: none; }
+.photo .email-img { display: block; width: 100%; height: auto; box-shadow: none; border-radius: 0; }
+:root[data-theme="dark"] .email-img { filter: invert(1) brightness(.88); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .email-img { filter: invert(1) brightness(.88); } }
 .photo figcaption { margin-top: .55rem; font: .85rem ui-monospace, Menlo, Consolas, monospace; color: var(--muted); }
 @media (max-width: 36rem) {
   .photo { float: none; margin: 0 auto 1.25rem; width: 12rem; }
@@ -133,3 +137,10 @@ img { max-width: 100%; }
 }
 .icons { gap: 1.75rem; }
 .icons a { display: inline-flex; }
+
+/* social icons under the photo */
+.photo .icons { justify-content: flex-start; gap: 1.1rem; margin: .7rem 0 0; }
+.photo .icons svg { width: 26px; height: 26px; }
+.photo .email-img { margin-bottom: .2rem; }
+.email-toggle { background: none; border: 0; padding: 0; cursor: pointer; color: var(--muted); display: inline-flex; }
+.email-toggle:hover, .email-toggle[aria-expanded="true"] { color: var(--link); }
