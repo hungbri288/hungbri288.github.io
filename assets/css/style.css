@@ -7,8 +7,16 @@
   --rule: #e4e4e4;
   --max: 46rem;
 }
+:root[data-theme="dark"] {
+  --bg: #17181a;
+  --text: #dcdcdc;
+  --muted: #9a9a9a;
+  --heading: #e8e8e8;
+  --link: #6cc0e0;
+  --rule: #333538;
+}
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: #17181a;
     --text: #dcdcdc;
     --muted: #9a9a9a;
@@ -105,3 +113,23 @@ img { max-width: 100%; }
 
 /* embedded CV */
 .pdf-embed { display: block; width: 100%; height: 85vh; min-height: 32rem; border: 1px solid var(--rule); border-radius: 3px; }
+
+/* theme toggle */
+.topbar nav { align-items: center; }
+.theme-toggle {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 2rem; height: 2rem; padding: 0; margin-left: .25rem;
+  background: none; border: 0; border-radius: 50%; color: var(--muted); cursor: pointer;
+}
+.theme-toggle:hover { color: var(--text); }
+.theme-toggle:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.theme-toggle .sun { display: none; }
+.theme-toggle .moon { display: block; }
+:root[data-theme="dark"] .theme-toggle .sun { display: block; }
+:root[data-theme="dark"] .theme-toggle .moon { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-toggle .sun { display: block; }
+  :root:not([data-theme="light"]) .theme-toggle .moon { display: none; }
+}
+.icons { gap: 1.75rem; }
+.icons a { display: inline-flex; }

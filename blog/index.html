@@ -4,6 +4,9 @@ title: Blog
 subtitle: Notes on research and trusting results
 permalink: /blog/
 ---
+{% if site.posts.size == 0 %}
+<p>The first post is coming soon.</p>
+{% else %}
 <ul class="posts">
   {% for post in site.posts %}
   <li>
@@ -15,3 +18,4 @@ permalink: /blog/
   </li>
   {% endfor %}
 </ul>
+{% endif %}
