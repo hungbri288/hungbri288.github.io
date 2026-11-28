@@ -11,10 +11,10 @@ title: Home
   <figure class="photo">
     <img src="{{ site.author.photo | relative_url }}" alt="Photo of {{ site.author.name }}">
     <figcaption>
-      <img id="email-reveal" class="email-img" src="{{ '/assets/img/email.png' | relative_url }}" alt="Email address (image)" hidden>
+      <img id="email-reveal" class="email-img" src="{{ '/assets/img/email.png' | relative_url }}" alt="Email address (image)">
       <ul class="icons">
         <li><button type="button" id="email-toggle" class="email-toggle" aria-label="Show email address" title="Email" aria-expanded="false" aria-controls="email-reveal">
-          <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5zm2.2.2L12 11.6l7.8-5.9a.5.5 0 0 0-.3-.1h-15a.5.5 0 0 0-.3.1zM20 8.1l-7.4 5.6a1 1 0 0 1-1.2 0L4 8.1v10.4c0 .3.2.5.5.5h15c.3 0 .5-.2.5-.5z"/></svg>
+          <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="3" fill="currentColor"/><path d="M3.5 7.5 12 14l8.5-6.5" fill="none" stroke="var(--bg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button></li>
         {% if site.author.scholar %}
         <li><a target="_blank" rel="noopener noreferrer" href="{{ site.author.scholar }}" aria-label="Google Scholar" title="Google Scholar">
@@ -38,8 +38,8 @@ title: Home
     (function () {
       var b = document.getElementById('email-toggle'), img = document.getElementById('email-reveal');
       b.addEventListener('click', function () {
-        var show = img.hidden;
-        img.hidden = !show;
+        var show = !img.classList.contains('show');
+        img.classList.toggle('show', show);
         b.setAttribute('aria-expanded', show);
         b.setAttribute('aria-label', show ? 'Hide email address' : 'Show email address');
       });
