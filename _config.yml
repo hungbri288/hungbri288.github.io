@@ -1,0 +1,28 @@
+# Site settings
+title: Hung Nguyen
+description: Personal website of Hung Nguyen, undergraduate researcher at Purdue University studying how AI systems fail.
+url: ""        # leave empty for username.github.io
+baseurl: ""    # leave empty for username.github.io
+
+author:
+  name: Hung Nguyen
+  tagline: Undergraduate at Purdue studying how AI systems fail and when a result can be trusted.
+  email_display: "nguy1215 @ purdue . edu"   # written out to avoid spam bots
+  photo: /assets/img/profile.svg             # replace with /assets/img/profile.jpg
+  scholar: "https://scholar.google.com/citations?user=ATpyNbUAAAAJ&hl=en"
+  github: "https://github.com/hungbri288"
+  linkedin: "https://www.linkedin.com/in/bribigbrain288"
+  twitter: ""   # optional, leave empty to hide
+  bluesky: ""   # optional, leave empty to hide
+
+nav:
+  - { title: about, url: / }
+  - { title: research, url: /research/ }
+  - { title: projects, url: /projects/ }
+  - { title: publications, url: /publications/ }
+  - { title: blog, url: /blog/ }
+  - { title: cv, url: /cv/ }
+
+markdown: kramdown
+permalink: /blog/:year/:month/:title/
+exclude: [README.md]
