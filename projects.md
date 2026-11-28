@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Projects
-subtitle: Methods, benchmarks, and tools
+subtitle: Methods and tools
 permalink: /projects/
 ---
 {% for p in site.data.projects %}

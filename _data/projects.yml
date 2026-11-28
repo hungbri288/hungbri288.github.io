@@ -1,9 +1,6 @@
 - name: Balanced loss for deepfake detection
   description: A training loss that pushes a detector to perform evenly across real images and every generator, instead of doing well on average. It is for researchers building detectors that need to catch fakes from sources they rarely saw in training.
   tags: [deepfake detection, imbalanced learning]
-- name: Face forgery benchmark
-  description: A benchmark of 1.6 million face images drawn from 28 datasets, used to test detection methods on five deepfake datasets. It is for researchers who want to see how a detector holds up when the data changes.
-  tags: [benchmark, deepfake detection]
 - name: Agent harness and evaluation
   description: A prototype agent harness with tool use and skill loading, plus tracing that turns each failure into a test case. It is for teams that want to know why an agent failed, not just that it did.
   tags: [LLM agents, evaluation]
