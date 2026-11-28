@@ -46,13 +46,13 @@ title: Home
     })();
   </script>
 
-  <p>I'm an undergraduate at <a href="https://www.purdue.edu">Purdue University</a> studying mathematics and statistics, with a minor in computer science. I study how AI systems fail, and how to tell when a result can be trusted. It started when changing only how retrieved information was formatted in a prompt made an AI agent work much better. Not knowing why bothered me more than the improvement pleased me.</p>
+  <p>I'm an undergraduate at <a href="https://www.purdue.edu">Purdue University</a> studying mathematics and statistics, with a minor in computer science. I study how AI systems fail and how to tell when a result can be trusted. It started when changing only how retrieved information was formatted in a prompt made an AI agent work much better. Not knowing why bothered me more than the improvement pleased me.</p>
 
   <p>In Prof. Shu Hu's M2 Lab at Purdue, I'm first author on two papers under review on imbalanced learning for deepfake detection: training detectors to perform evenly across real images and every generator, not just well on average.</p>
 
   <p>Now I'm studying reasoning models that reach a correct answer and then talk themselves out of it. In industry, I've built LLM agents and retrieval systems, including an agent harness that turns each failure into a test case. I plan to apply to PhD programs.</p>
 
-  <p>Outside of research, ever since I started cooking for myself and skipped the dining halls, I've been hooked on yogurt bowls with frozen blueberries, bananas, and strawberries. One bowl is about 200 calories and 17g of protein, and it's the little icon in your browser tab.</p>
+  <p>(Ever since I started cooking for myself and got out of the dining halls, I've been addicted to yogurt bowls with frozen blueberries, bananas, and strawberries. One bowl is about 200 calories and 17g of protein, and it's the little icon in your browser tab!)</p>
 </div>
 
 <h2>news</h2>
