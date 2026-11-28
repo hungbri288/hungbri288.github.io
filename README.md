@@ -2,11 +2,6 @@
 
 A small Jekyll site for GitHub Pages.
 
-## Publish
-1. Create a repo named `yourusername.github.io` and push these files to the `main` branch.
-2. In the repo, go to Settings > Pages and set the source to "Deploy from a branch", branch `main`, folder `/ (root)`.
-3. Visit https://yourusername.github.io after a minute or two.
-
 ## Edit
 - `_config.yml`: name, tagline, email, photo, social links, nav
 - `index.md`: About text
