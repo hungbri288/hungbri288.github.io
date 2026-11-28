@@ -7,8 +7,7 @@ permalink: /research/
 I study how AI systems fail, and how to tell when a result can be trusted.
 
 ### Failures hidden behind an average
-A model can look good overall and still fail at the one thing that matters. A deepfake detector I trained scored 98% on real images but only 40 to 60% on fakes from each generator, so a single accuracy number made it look far better than it was. My work in Purdue's M2 Lab is on training methods that balance performance across classes and across the sources the data comes from. The first paper focuses on deepfake detection. The second extends the idea to other settings, including medical images. I wrote about what this taught me in [Check the pipeline before you trust the result]({{ '/blog/2026/11/check-the-pipeline-before-you-trust-the-result/' | relative_url }}).
-
+A model can look good overall and still fail at the one thing that matters. A deepfake detector I trained scored 98% on real images but only 40 to 60% on fakes from each generator, so a single accuracy number made it look far better than it was. My work in Purdue's M2 Lab is on training methods that balance performance across classes and across the sources the data comes from. The first paper focuses on deepfake detection. The second extends the idea to other settings, including medical images.
 ### Reasoning models that lose a correct answer
 Reasoning models write out their thinking before they answer. Sometimes the correct answer appears in that thinking and the final answer is still wrong. In an informal experiment, this happened in 3 of 10 generations that ended without a valid answer. I want to know whether we can tell, from inside the model, when a correct answer is about to be lost.
 
