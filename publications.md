@@ -4,6 +4,8 @@ title: Publications
 permalink: /publications/
 ---
 {% capture bold %}<strong>{{ site.author.name }}</strong>{% endcapture %}
+{% if site.data.publications %}
+{% if site.data.publications.size > 0 %}
 {% assign groups = site.data.publications | group_by: "year" | sort: "name" | reverse %}
 {% for g in groups %}
 <div class="year">{{ g.name }}</div>
@@ -16,6 +18,8 @@ permalink: /publications/
 </div>
 {% endfor %}
 {% endfor %}
+{% endif %}
+{% endif %}
 
 <p>I am first author on two papers under review on imbalanced learning for deepfake detection. I will list them here once they are public.</p>
 
